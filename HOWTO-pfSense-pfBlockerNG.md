@@ -26,7 +26,7 @@ Before configure DNSBL, IPv4 blacklist or reputation, it is necessary to configu
 * In _Interface/Rules Configuration_ section, fill the following fields:
   * **Inbound Firewall Rules**: Select `WAN` and `Block`
   * **Outbound Firewall Rules**: Select `LAN` and `Reject`
-    * If you have more than one internal interface, press CTRL and select the desirate interfaces
+    * If you have more than one internal interfaces, press CTRL or CMD (for Mac users) and click on interfaces
   * **OpenVPN Interface**: `checked`
   * **IPSec Interface**: `checked`
   * **Floating Rules**: `checked`
@@ -50,7 +50,7 @@ TODO
     * **DNSBL SSL Listening Port**: Enter `8443`
     * **DNSBL Listening Interface**: Select `LAN` or another internal interface
     * **DNSBL Firewall Rule**: `Checked`
-      * If you have several internal interfaces, press CTRL and select each interface
+      * If you have several internal interfaces, press CTRL or CMD (for Mac users) and click on interface
   * In _DNSBL IP Firewall Rule Settings_ section, fill the following fields:
     * **List Action**: Select `Deny Both`
     * **Enable Logging**: Select `Enable`
@@ -175,7 +175,7 @@ TODO
       * Clicl on **+ Add** button
       * Select `ON`, `EasyPrivacy`, enter `EasyListWOElements`
   * In _DNSBL - EasyList Settings_ section, fill the following fields:
-    * **Categories**: Press CTRL + click to select following categories:
+    * **Categories**: Press CTRL or CMD (for Mac users) + click to select following categories:
       * `EASYLIST Adservers`
       * `EASYLIST Adservers Popup`
       * `EASYLIST Adult Adservers`
