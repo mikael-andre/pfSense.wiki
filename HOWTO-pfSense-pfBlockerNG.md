@@ -2,7 +2,7 @@
 This how-to aims to install and configure pfblockerNG package
 ## 1. Package Manager
 First of all, you need to install the package on pfSense appliance
-* To do it, go to **System** > Package Manager** > **Available Packages**
+* To do it, go to **System** > **Package Manager** > **Available Packages**
 * In _Search_ section, fill the following fields:
   * **Search terms**: Type `pfBlockerNG`
   * Click on **Search** button
