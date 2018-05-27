@@ -74,7 +74,7 @@ forward-addr: 149.112.112.112@853
 You can perform some verifications to confirm all DNS requests are sent by TLS protocol.
 The best way to do it is Packet Capture
 * To do it, go to **Diagnostics** > **Packet Capture**
-* In _Packet Capture Options, fill the following fields:
+* In _Packet Capture Options_, fill the following fields:
   * **Interface**: Select `WAN`
   * **Promiscuous**: `Not checked`
   * **Address Family**: Select `Any`
@@ -91,7 +91,7 @@ Once all parameters are set, click on **Start** button
 * Back to the pfSense:
   * Click on **Stop** button.
   * To view the packet capture from Wireshark, download it via **Download** button.
-* In Wireshark, go to **Statistics** > **Conversation**
+* In _Wireshark_, go to **Statistics** > **Conversation**
   * Normally, you don't have anymore UDP flow on port 53 (UDP tab)
   * In TCP tab, you can see
     * Your WAN IP address as source
