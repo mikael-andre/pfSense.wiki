@@ -1,4 +1,4 @@
-# HOWTO+pfSense+pfblockerNG
+# HOWTO+pfSense+pfBlockerNG
 This how-to aims to install and configure pfblockerNG package
 ## 1. Package Manager
 First of all, you need to install the package on pfSense appliance
