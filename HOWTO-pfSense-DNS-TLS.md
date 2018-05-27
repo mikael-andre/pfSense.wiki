@@ -74,7 +74,7 @@ forward-addr: 149.112.112.112@853
 You can perform some verifications to confirm all DNS requests are sent by TLS protocol.
 The best way to do it is Packet Capture
 * To do it, go to **Diagnostics** > **Packet Capture**
-* In _Packet Capture Options_, fill the following fields:
+* In _Packet Capture Options_ section, fill the following fields:
   * **Interface**: Select `WAN`
   * **Promiscuous**: `Not checked`
   * **Address Family**: Select `Any`
