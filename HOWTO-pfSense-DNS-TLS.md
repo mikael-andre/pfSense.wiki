@@ -5,14 +5,20 @@ First of all, you need to configure CloudFare DNS to forward DNS queries from pf
 * To do it, go to **System** > **General Setup**
 * In _DNS Server Settings_ section, fill the following fields:
   * **DNS Servers**
-    * **Address**: 1.0.0.1
+    * **Address**: 1.0.0.1: Click on **+ Add DNS Server** to add the first CloudFare DNS server
     * **Gateway**: Select the correct gateway if you have multiple WAN connection
   * **Add DNS Server**: Click on **+ Add DNS Server** to add the second CloudFare DNS server
     * **Address**: 1.1.1.1
     * **Gateway**: Select the correct gateway if you have multiple WAN connection
+  * **DNS Servers**: Click on **+ Add DNS Server** to add the first Quad9 DNS servers
+    * **Address**: 9.9.9.9
+    * **Gateway**: Select the correct gateway if you have multiple WAN connection
+  * **Add DNS Server**: Click on **+ Add DNS Server** to add the second Quad9 DNS servers
+    * **Address**: 149.112.112.112
+    * **Gateway**: Select the correct gateway if you have multiple WAN connection
 * Click on the **Save** button once all field are filling
 ## 2. DNS Resolver setup
-Once CloudFare DNS are set up in General Setup, you need to configure unbound also known as DNS Resolver on the pfSense Appliance
+Once Quad9 and CloudFare DNS are set up in General Setup, you need to configure unbound also known as DNS Resolver on the pfSense Appliance
 * To do it, go to **Services** > **DNS Resolver** > **General Settings**
 * In _General DNS Resolver Options_ section, fill the following fields:
   * **Enable**: `Checked`
@@ -25,13 +31,14 @@ Once CloudFare DNS are set up in General Setup, you need to configure unbound al
     * If you have an internal DNS server and have some alias object with internal FQDN, you have to define another outgoing network interface in order to join your internal DNS server.
   * **System Domain Local Zone Type**: Select `Transparent`
   * **DNSSEC**: `Checked`
-  * **DNS Query Forwarding**: `Not checked`
+  * **DNS Query Forwarding**: `Checked`
+  * **Use SSL/TLS for outgoing DNS Queries to Forwarding Servers**: `Checked`
   * **DHCP Registration**: `Not checked` (because I don't use internal DHCP service)
   * **Static DHCP**: `Not checked` (because I don't use internal DHCP service)
   * **OpenVPN Clients**: `Not checked`
   * **Display Custom Options**: Click on the `Gear`
   * **Custom option**:
-    * In addition to CloudFare DNS servers, I add Quad9 DNS servers
+    * If you used my previous tutorial, you can remove the following custom options:
 ````
 server:
 forward-zone:
