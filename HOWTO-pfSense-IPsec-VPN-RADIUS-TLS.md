@@ -180,11 +180,13 @@ First of all, you need to create an Internal Root CA on your pfSense appliance.
   * **IP Compression**: `Not checked`
   * **Strict interface binding**: `Checked`
   * **Unencrypted payloads in IKEv1 Main Mode**: `Not checked`
-  * **Enable Maximum MSS**: `Not checked`
+  * **Enable Maximum MSS**: `Checked`
+  * **Maximum MSS**: `1300`
   * **Enable Cisco Extensions**: `Checked`
   * **Strict CRL Checking**: `Checked`
   * **Make before Break**: `Not checked`
   * **Auto-exclude LAN address**: `Not checked`
+  * **Asynchronous Cryptography**: `Checked`
 * To validate, click on **Save** button
 ## On the RADIUS Server
 ### 1. Install FreeRADIUS server
@@ -246,8 +248,8 @@ eap {
 ```
 * Modify `/etc/raddb/mods-config/files/authorize`
 ```
-<CN_OF_VPN_USER>	NAS-Port-Type == Virtual
-	Auth-Type := EAP
+<CN_OF_VPN_USER>  NAS-Port-Type == Virtual
+  Auth-Type := EAP
 ```
 * Modify `/etc/raddb/sites-available/default`
 ```
@@ -411,20 +413,20 @@ Mon May 21 08:31:11 2018 : Auth: (24) Login OK: [<COMMON NAME OF VPN USER CERTIF
   * `tailf /var/log/radius/radacct/<IP ADDRESS OF PFSENSE APPLIANCE>/detail-20180521`
 ```
 Mon May 21 08:31:11 2018
-	Acct-Status-Type = Start
-	Acct-Session-Id = "1526331345-11"
-	NAS-Port-Type = Virtual
-	Service-Type = Framed-User
-	NAS-Port = 11
-	NAS-Port-Id = "con1"
-	NAS-IP-Address = <PUBLIC IP ADDRESS OF PFSENSE APPLIANCE>
-	Called-Station-Id = "<PUBLIC IP ADDRESS OF PFSENSE APPLIANCE>[4500]"
-	Calling-Station-Id = "<PUBLIC IP ADDRESS OF VPN USER>[4500]"
-	User-Name = "<COMMON NAME OF VPN USER CERTIFICATE>"
-	Framed-IP-Address = <IP ADDRESS OF VPN USER IN VIRTUAL POOL>
-	NAS-Identifier = "strongSwan"
-	Event-Timestamp = "May 21 2018 08:31:11 UTC"
-	Tmp-String-9 = "ai:"
-	Acct-Unique-Session-Id = "bf27007d81162a0c013b43f31231e9a2"
-	Timestamp = 1526891471
+  Acct-Status-Type = Start
+  Acct-Session-Id = "1526331345-11"
+  NAS-Port-Type = Virtual
+  Service-Type = Framed-User
+  NAS-Port = 11
+  NAS-Port-Id = "con1"
+  NAS-IP-Address = <PUBLIC IP ADDRESS OF PFSENSE APPLIANCE>
+  Called-Station-Id = "<PUBLIC IP ADDRESS OF PFSENSE APPLIANCE>[4500]"
+  Calling-Station-Id = "<PUBLIC IP ADDRESS OF VPN USER>[4500]"
+  User-Name = "<COMMON NAME OF VPN USER CERTIFICATE>"
+  Framed-IP-Address = <IP ADDRESS OF VPN USER IN VIRTUAL POOL>
+  NAS-Identifier = "strongSwan"
+  Event-Timestamp = "May 21 2018 08:31:11 UTC"
+  Tmp-String-9 = "ai:"
+  Acct-Unique-Session-Id = "bf27007d81162a0c013b43f31231e9a2"
+  Timestamp = 1526891471
 ```
