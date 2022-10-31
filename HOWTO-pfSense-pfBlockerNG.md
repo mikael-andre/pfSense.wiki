@@ -136,7 +136,6 @@ TODO
       * Name: `hpHostsAds`, URL: `http://jasonhill.co.uk/pfsense/ad_servers_dnsbl.txt`;
       * Name: `Cameleon`, URL: `http://sysctl.org/cameleon/hosts`;
       * Name: `RansomwareDomainBlocklist`, URL: `https://ransomwaretracker.abuse.ch/downloads/RW_DOMBL.txt`;
-      * Name: `Cryptolocker`, URL: `http://osint.bambenekconsulting.com/feeds/c2-dommasterlist.txt`;
       * Name: `DNSBLMalicious`, URL: `http://winhelp2002.mvps.org/hosts.txt`;
       * Name: `OpenFish`, URL: `https://www.openphish.com/feed.txt`;
       * Name: `Phishtank`, URL: `http://data.phishtank.com/data/online-valid.csv`;
@@ -147,16 +146,16 @@ TODO
       * Name: `StevenBlack`, URL: `https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts`;
       * Name: `DisconnectTracking`, URL: `https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt`;
       * Name: `DisconnectAds`, URL: `https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt`;
-      * Name: `CoinlistBrowser`, URL: `https://raw.githubusercontent.com/ZeroDot1/CoinBlockerLists/master/hosts_browser`;
+      * Name: `CoinlistBrowser`, URL: `https://zerodot1.gitlab.io/CoinBlockerLists/hosts_browser`;
       * Name: `Princeton`, URL: `https://gist.githubusercontent.com/BBcan177/b6df57cef74e28d90acf1eec93d62d3b/raw/f0996cf5248657ada2adb396f3636be8716b99eb/MS-4`;
       * Name: `ISClow`, URL: `https://isc.sans.edu/feeds/suspiciousdomains_Low.txt`;
       * Name: `DShieldMedium`, URL: `https://dshield.org/feeds/suspiciousdomains_Medium.txt`;
       * Name: `DShieldHigh`, URL: `https://dshield.org/feeds/suspiciousdomains_High.txt`;
       * Name: `WindowsTelemetry`, URL: `https://raw.githubusercontent.com/WindowsLies/BlockWindows/master/hostslist`;
-      * Name: `Quidsup`, URL: `https://raw.githubusercontent.com/quidsup/notrack/master/trackers.txt`;
+      * Name: `Quidsup`, URL: `https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-blocklist.txt`;
       * Name: `AdGuardDNS`, URL: `https://v.firebog.net/hosts/AdguardDNS.txt`;
-      * Name: `HostsFile`, URL: `https://hosts-file.net/ad_servers.txt`;
-      * Name: `CoinlistHost`, URL: `https://raw.githubusercontent.com/ZeroDot1/CoinBlockerLists/master/hosts`;
+      * Name: `CoinlistHost`, URL: `https://zerodot1.gitlab.io/CoinBlockerLists/hosts`;
+      * Name: `CoinlistHost_optional`, URL: `https://zerodot1.gitlab.io/CoinBlockerLists/hosts_optional`;
       * Name: `AirelleHrsk`, URL: `https://v.firebog.net/hosts/Airelle-hrsk.txt`;
       * Name: `PrigentMalware`, URL: `https://v.firebog.net/hosts/Prigent-Malware.txt`;
       * Name: `PrigentPhishing`, URL: `https://v.firebog.net/hosts/Prigent-Phishing.txt`;
@@ -164,10 +163,6 @@ TODO
       * Name: `ISCmedium`, URL: `https://isc.sans.edu/feeds/suspiciousdomains_Medium.txt`;
       * Name: `ISChigh`, URL: `https://isc.sans.edu/feeds/suspiciousdomains_High.txt`;
       * Name: `StevenBlackAds`, URL: `https://raw.githubusercontent.com/StevenBlack/hosts/master/data/UncheckyAds/hosts`;
-      * Name: `HostsFileExp`, URL: `https://hosts-file.net/exp.txt`;
-      * Name: `HostsFileEmd`, URL: `https://hosts-file.net/emd.txt`;
-      * Name: `HostsFilePsh`, URL: `https://hosts-file.net/psh.txt`;
-      * Name: `HostsFileGrm`, URL: `https://hosts-file.net/grm.txt`;
       * Name: `StevenBlackKAdHosts`, URL: `https://raw.githubusercontent.com/StevenBlack/hosts/master/data/KADhosts/hosts`;
       * Name: `StevenBlackSpam`, URL: `https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.Spam/hosts`;
       * Name: `W3KBL`, URL: `https://v.firebog.net/hosts/static/w3kbl.txt`;
@@ -182,7 +177,7 @@ TODO
       * Name: `ChefKoch2`, URL: `https://gist.githubusercontent.com/CHEF-KOCH/5a7b1593d1880f906b12a3c87cee4500/raw/3ba028508feb2ef67a3d7ab75f428fd284223e8b/WebRTC%2520tracking%2520list%2520%255B2017%2520Edition%255D.txt`;
       * Name: `SamsungSmart`, URL: `https://v.firebog.net/hosts/static/SamsungSmart.txt`;
       * Name: `EasyPrivacy2`, URL: `https://v.firebog.net/hosts/Easyprivacy.txt`;
-      * Name: `GiftCardKiller`, URL: `https://raw.githubusercontent.com/TakoYachty/Gift-Card-Killer/master/giftcardkiller.txt`;
+      * Name: `GiftCardKiller`, URL: `https://raw.githubusercontent.com/TakoYachty/Gift-Card-Killer/master/Mega%20Untrusted%20Hosts%20Blocker.txt`;
     * **List Action**: Select `Unbound`
     * **Update Frequency**: Select `Once a day`
     * **Weekly (Day of Week)**: Select `Monday`
